@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/romejro/Romejrotv-updates/releases/download/phone-v1.0.4/app-phone-release.apk",
-  "changelog": "Wydanie 1.0.4: Automatyczne zamykanie odtwarzacza po zakończeniu wideo/napisów, odliczanie 15s przy wyłączonym autoodtwarzaniu, zapytanie „Czy dalej oglądasz?” po 3 odcinkach bez interakcji oraz automatyczne zapytanie o powiadomienia po instalacji.",
-  "sha256": "86feead63120bdaa1f97ec99fc1cb8e385ba7f3718ef4b6657d472f180c1a335",
+  "versionCode": 6,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/romejro/Romejrotv-updates/releases/download/phone-v2.0/app-phone-release.apk",
+  "changelog": "Wydanie 2.0: Przycisk „Pomiń czołówkę” (rozdziały + TheIntroDB), przycisk „Następny odcinek” dopasowany do napisów końcowych z korektą długości, usprawnione rozwiązywanie źródeł (captcha/WebView), odświeżone przeglądanie kategorii oraz poprawki stabilności sesji i odtwarzania.",
+  "sha256": "5bdc61febc48538d56d2564125f606a365538d27ea78a33bab62cfc13e577a8c",
   "minSdk": 24,
-  "sizeBytes": 237636338
+  "sizeBytes": 237702640
 }
