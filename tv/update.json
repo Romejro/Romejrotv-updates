@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/romejro/Romejrotv-updates/releases/download/tv-v1.0.3/app-tv-release.apk",
-  "changelog": "Wydanie 1.0.3: Automatyczne zamykanie odtwarzacza po zakończeniu wideo/napisów, odliczanie 15s przy wyłączonym autoodtwarzaniu oraz zapytanie „Czy dalej oglądasz?” z odliczaniem 30s po 3 odcinkach bez użycia pilota.",
-  "sha256": "0a89bf008448a4519143a7aaa18d41d986005db124d25fea089036367081fd94",
+  "versionCode": 5,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/romejro/Romejrotv-updates/releases/download/tv-v2.0/app-tv-release.apk",
+  "changelog": "Wydanie 2.0: Przycisk „Pomiń czołówkę” (rozdziały + TheIntroDB), przycisk „Następny odcinek” dopasowany do napisów końcowych z korektą długości, usprawnione rozwiązywanie źródeł (captcha/WebView), odświeżone przeglądanie kategorii i wyszukiwarki oraz poprawka nawigacji rzędów na ekranie głównym.",
+  "sha256": "a8687b4130617318e914370398a8bc21a9b390e0a81f7987a0cabadddda04351",
   "minSdk": 24,
-  "sizeBytes": 132300205
+  "sizeBytes": 132424909
 }
